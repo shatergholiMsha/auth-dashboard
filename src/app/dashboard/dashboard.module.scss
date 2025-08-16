@@ -1,0 +1,88 @@
+.dashboard {
+  background-color: #111;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 40px;
+}
+.profileCard {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 550px;
+  text-align: center;
+  color: #fff;
+  position: relative;
+}
+.cover {
+  background: linear-gradient(90deg, #ff8800, #e57400);
+  height: 120px;
+}
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #111;
+  position: absolute;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: cover;
+}
+.nameBox {
+  margin: 48px auto 8px;
+  background-color: rgba(0,0,0,0.45);
+  padding: 8px 20px;
+  border-radius: 999px;
+  display: inline-block;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  }
+  
+  .name {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1;
+  
+  }
+.email, .city {
+  font-size: 13px;
+  color: #aaa;
+  margin: 2px 0;
+}
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+  padding: 10px 0;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+
+  .number {
+    display: block;
+    font-weight: bold;
+    color: #ff8800;
+    font-size: 18px;
+  }
+  .label {
+    font-size: 12px;
+    color: #ccc;
+  }
+}
+.logoutBtn {
+  background-color: #ff8800;
+  border: none;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  
+  &:hover {
+    background-color: #f59535;
+  }
+}

@@ -1,0 +1,29 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  
+  .label {
+    font-size: 0.875rem;
+    color: #444;
+  }
+  
+  .input {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+  
+    &:focus {
+      outline: none;
+      border-color: #0070f3;
+      box-shadow: 0 0 4px rgba(0, 112, 243, 0.3);
+    }
+  }
+  
+  .error {
+    font-size: 0.75rem;
+    color: #d32f2f;
+  }
+  
